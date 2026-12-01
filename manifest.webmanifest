@@ -1,0 +1,11 @@
+{
+  "name": "Night Chase",
+  "short_name": "Night Chase",
+  "description": "A spooky hide-and-survive chase game.",
+  "start_url": "./",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#090c0d",
+  "theme_color": "#090c0d",
+  "icons": []
+}
